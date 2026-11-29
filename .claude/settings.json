@@ -1,0 +1,15 @@
+{
+  "enabledPlugins": {
+    "dev-workflow@pixee-internal-agent-plugins": true,
+    "devrev@pixee-internal-agent-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "pixee-internal-agent-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "pixee/pixee-internal-agent-plugins"
+      },
+      "autoUpdate": true
+    }
+  }
+}
