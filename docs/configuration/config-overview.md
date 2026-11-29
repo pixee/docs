@@ -41,23 +41,25 @@ If a PIXEE.yaml file is invalid or contains syntax errors, Pixee falls back to o
 
 Use this table to jump to the right page for your configuration task.
 
-| I want to...                                          | Go to                                                |
-| ----------------------------------------------------- | ---------------------------------------------------- |
-| Exclude specific files or directories from analysis   | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
-| Ignore specific findings or CWE categories            | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
-| Enable or disable specific fix types                  | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
-| Customize PR formatting (labels, title prefix)        | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
-| Add or remove repositories from monitoring            | [Repository Management](/configuration/repositories) |
-| Organize repos by team or business unit               | [Repository Management](/configuration/repositories) |
-| Set scan schedules or switch to on-demand analysis    | [Operations](/configuration/operations)              |
-| Route notifications to Slack or email                 | [Notifications](/configuration/operations)           |
-| Set up webhook integrations for custom workflows      | [Notifications](/configuration/operations)           |
-| Manage team member access and roles                   | [Users & Access](/configuration/users)               |
-| Configure SSO with your identity provider             | [Users & Access](/configuration/users)               |
-| Tune AI triage sensitivity                            | [AI Settings](/configuration/ai-settings)            |
-| Control which finding categories get AI-powered fixes | [AI Settings](/configuration/ai-settings)            |
-| Configure reporting exports or dashboards             | [Reporting](/configuration/operations)               |
-| Export data for compliance audits                     | [Reporting](/configuration/operations)               |
+| I want to...                                                           | Go to                                                |
+| ---------------------------------------------------------------------- | ---------------------------------------------------- |
+| Exclude specific files or directories from analysis                    | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
+| Ignore specific findings or CWE categories                             | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
+| Enable or disable specific fix types                                   | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
+| Customize PR formatting (labels, title prefix)                         | [PIXEE.yaml Reference](/configuration/pixee-yaml)    |
+| Set security policy for every repository, a project, or one repository | [Preferences](/configuration/preferences)            |
+| See which preferences a repository's analysis receives                 | [Preferences](/configuration/preferences)            |
+| Add or remove repositories from monitoring                             | [Repository Management](/configuration/repositories) |
+| Organize repos by team or business unit                                | [Repository Management](/configuration/repositories) |
+| Set scan schedules or switch to on-demand analysis                     | [Operations](/configuration/operations)              |
+| Route notifications to Slack or email                                  | [Notifications](/configuration/operations)           |
+| Set up webhook integrations for custom workflows                       | [Notifications](/configuration/operations)           |
+| Manage team member access and roles                                    | [Users & Access](/configuration/users)               |
+| Configure SSO with your identity provider                              | [Users & Access](/configuration/users)               |
+| Tune AI triage sensitivity                                             | [AI Settings](/configuration/ai-settings)            |
+| Control which finding categories get AI-powered fixes                  | [AI Settings](/configuration/ai-settings)            |
+| Configure reporting exports or dashboards                              | [Reporting](/configuration/operations)               |
+| Export data for compliance audits                                      | [Reporting](/configuration/operations)               |
 
 ## Getting Started with Configuration
 

@@ -55,7 +55,7 @@ Pixee improves from the signals your team sends when it interacts with Pixee-gen
 
 When Pixee classifies a finding as a true positive but your team disagrees — or vice versa — you can override the triage verdict. Overrides are the strongest feedback signal available.
 
-**How to override:** Overrides can be submitted in three ways: by providing feedback directly on an individual triage result, via natural language preferences in PIXEE.yaml, or through Organization Preferences in the UI.
+**How to override:** Overrides can be submitted in three ways: by providing feedback directly on an individual triage result, via natural language preferences in PIXEE.yaml, or through [Preferences](/configuration/preferences) in the UI.
 
 **What happens when you override:**
 
@@ -72,7 +72,7 @@ For organizations with specific policies — approved libraries, banned patterns
 **Mechanisms for providing enterprise context:**
 
 - **PIXEE.yaml** — per-repository configuration for fix scope and behavior preferences.
-- **Organization Preferences** — org-level configuration in the UI for specifying approved libraries, banned patterns, and internal framework conventions that apply across all repositories.
+- **Preferences** — admin-written policy for the organization, each project, and each repository: approved libraries, banned patterns, rules to enable or disable, paths to exclude. The most specific level wins where they conflict. See [Preferences](/configuration/preferences).
 - **Codebase reading** — Pixee automatically detects internal libraries and frameworks by analyzing imports, dependency manifests, and usage patterns. If your organization uses an internal HTTP client wrapper, Pixee detects it and uses it in fixes.
 
 For organizations managing hundreds of repositories, the [Phased Rollout Guide](/enterprise/phased-rollout) covers organization-wide deployment strategy that accounts for repository-level variation in conventions and risk tolerance.
