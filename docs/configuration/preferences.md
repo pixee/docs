@@ -164,6 +164,6 @@ Pixee benchmarks synthesis on every stable release. The benchmark is a set of le
 
 The latest stable release measured and passed these reasoning models:
 
-- `gpt-6-luna`
+- _To be filled in from the "Preferences synthesis" line of the latest stable release's Model Evaluation run before this page is published._
 
 Other reasoning models can be benchmarked on request; contact your account team.
