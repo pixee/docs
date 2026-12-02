@@ -160,10 +160,10 @@ The organization **Preferences** tab and each project's **Preferences** tab show
 
 ## Models measured
 
-Pixee benchmarks synthesis on every stable release. The benchmark is a set of level combinations with known conflicting and non-conflicting statements. They include a rule enable against a rule disable, a rule enable against an allowlist, and a path exclusion against an inclusion. Each combination runs five times, and every run must override exactly the conflicting statements.
+Pixee benchmarks synthesis on a reasoning model before listing it here. The benchmark is a set of level combinations with known conflicting and non-conflicting statements. They include a rule enable against a rule disable, a rule enable against an allowlist, and a path exclusion against an inclusion. Each combination runs five times, and every run must override exactly the conflicting statements.
 
-The latest stable release measured and passed these reasoning models:
+These reasoning models were measured and passed:
 
-- _To be filled in from the "Preferences synthesis" line of the latest stable release's Model Evaluation run before this page is published._
+- `gpt-6-luna`
 
 Other reasoning models can be benchmarked on request; contact your account team.
