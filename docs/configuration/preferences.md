@@ -158,12 +158,4 @@ The organization **Preferences** tab and each project's **Preferences** tab show
 | A level ends in a block that is never closed                                                             | Analyses fail until the block is closed in the level named.                                                                                                                                                                                                                                |
 | No reasoning model is configured                                                                         | Analyses fail until an operator sets the reasoning model in the admin console.                                                                                                                                                                                                             |
 
-## Models measured
-
-Pixee benchmarks synthesis on a reasoning model before listing it here. The benchmark is a set of level combinations with known conflicting and non-conflicting statements. They include a rule enable against a rule disable, a rule enable against an allowlist, and a path exclusion against an inclusion. Each combination runs five times, and every run must override exactly the conflicting statements.
-
-These reasoning models were measured and passed:
-
-- `gpt-6-luna`
-
-Other reasoning models can be benchmarked on request; contact your account team.
+To have Pixee benchmark synthesis on a particular reasoning model, contact your account team.
