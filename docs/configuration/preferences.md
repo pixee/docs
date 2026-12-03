@@ -87,7 +87,7 @@ A statement is the unit that applies or is overridden. Link reference definition
 | Payments project        | "Always prefer the ESAPI library to mitigate path traversal."                                               |
 | payments-api repository | "ESAPI is not compatible with this repository; use our internal FooBar library to mitigate path traversal." |
 
-The analysis of payments-api receives "Use parameterized queries for all SQL." and the repository statement, in their authors' words. The preview shows the project statement struck through and overridden by the repository statement. It gives the reason "The repository says ESAPI does not work there and names FooBar for the same purpose."
+The analysis of payments-api receives "Use parameterized queries for all SQL." and the repository statement, in their authors' words. That is all the preview shows in **As received**, the view it opens on. Its **Annotated** view shows the project statement struck through and overridden by the repository statement, with the reason "The repository says ESAPI does not work there and names FooBar for the same purpose."
 
 A repository statement such as "No organization preferences apply to this repository." overrides every organization statement except headings and thematic breaks. The statement itself reaches the analysis as written.
 
@@ -111,27 +111,26 @@ So every statement in the effective document is a statement from one of the leve
 
 Repositories with the same inputs share one document. After an upgrade that changes the synthesis version, or a change of reasoning model, each repository with more than one non-empty level regenerates its document at its next analysis.
 
-**The analysis receives only the statements that apply.** Level labels, overridden statements, and reasons appear only in the preview and on the result.
+**The analysis receives only the statements that apply.** Level labels, overridden statements, and reasons appear only in the **Annotated** view of the preview and of each result's **PREFERENCES** tab.
 
 **Length limit.** The effective document can be at most 250,000 characters by default. Operators can change this with the Helm value `platform.preferences.maxEffectiveCharacters`. The limit applies only when more than one level is non-empty. If analyses often wait for other repositories' preferences to be generated, operators can raise `platform.preferences.generationConcurrency` (default 2).
 
 ## The preview and each result's preferences
 
-**Effective preferences.** A repository's **Preferences** tab shows **Effective preferences**: what the repository's next analysis receives. It shows:
+**Effective preferences.** A repository's **Preferences** tab shows **Effective preferences**: what the repository's next analysis receives. Above the document, it lists the version and author of each level it was built from. When only one level applies, the preview names that level and says it is used unchanged.
 
-- each statement, labeled with its level;
-- each overridden statement struck through, beside every statement that overrode it and the model's one-sentence reason;
-- the version and author of each level it was built from.
+The document has two views, and the preview opens on **As received**:
 
-**As received** shows the exact text the analysis receives. When only one level applies, the preview names that level and says it is used unchanged.
+- **As received** shows the exact text the analysis receives: the statements that apply, with no level labels and no overridden statements.
+- **Annotated** labels each statement with its level. Each overridden statement stays in place, struck through and tagged **Overridden**, followed by every statement that overrode it and the model's one-sentence reason.
 
 **When generation fails,** the preview shows the cause, the error's detail, the levels involved with their sizes, and what to do (see [When preferences can't be generated](#when-preferences-cant-be-generated)). A failed **Regenerate** never replaces a document that is already ready for the same inputs: the preview says the latest regeneration failed, and analyses keep using the ready document until a regeneration succeeds.
 
 **Out of date.** The preview says when it is out of date, because its inputs changed: a level, the repository's project, the reasoning model, the length limit, or Pixee's synthesis version. The next analysis combines the levels again. An admin can select **Regenerate** to see the result now.
 
-**Each result's PREFERENCES tab.** Each analysis result's **PREFERENCES** tab shows the document that analysis used, with each level's version and author, and the model and synthesis version when a model ran. It keeps showing that document after the levels change. Results from before project and repository preferences show the text they used, without levels.
+**Each result's PREFERENCES tab.** Each analysis result's **PREFERENCES** tab shows the document that analysis used, with each level's version and author, and the model and synthesis version when a model ran. It has the same **As received** and **Annotated** views, and also opens on **As received**. It keeps showing that document after the levels change. Results from before project and repository preferences show the text they used, without levels.
 
-**History.** Each level's **History** shows every save that changed its text: who saved it, when, the diff against the previous version, and the full text. A save of identical text records no new version. The organization's history starts with the version in force when Pixee was upgraded to the release that added project and repository preferences.
+**History.** Each level's **History** shows the level's latest 10 versions, newest first: who saved each one, when, the diff against the previous version, and the full text. A save of identical text records no new version. Older versions don't appear in **History**, but the API and the CLI return every version. The level's `history` command, such as `pixee organization preferences history`, lists every version, and `--version-number <n>` prints that version's text. The organization's history starts with the version in force when Pixee was upgraded to the release that added project and repository preferences.
 
 ## Conflict warning
 
