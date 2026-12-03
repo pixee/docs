@@ -56,7 +56,7 @@ Only admins edit preferences when role enforcement is on: signed-in admins, serv
 
 A save made with the shared API key doesn't name a person. The edit history shows its author as `api-token`. If you need every edit to name its author, use a service account in the admin group instead of the shared API key.
 
-If another admin saved the level after you opened it, your save is refused and names who saved it and when. Reload the level and make your change again.
+If another admin saved the level after you opened it, your save is refused and names who saved it and when. Select **Copy changes**: it copies your edit to the clipboard and reloads the level. Then make your change again.
 
 ## Statements
 
@@ -87,7 +87,7 @@ A statement is the unit that applies or is overridden. Link reference definition
 | Payments project        | "Always prefer the ESAPI library to mitigate path traversal."                                               |
 | payments-api repository | "ESAPI is not compatible with this repository; use our internal FooBar library to mitigate path traversal." |
 
-The analysis of payments-api receives "Use parameterized queries for all SQL." and the repository statement, in their authors' words. That is all the preview shows in **As received**, the view it opens on. Its **Annotated** view shows the project statement struck through and overridden by the repository statement, with the reason "The repository says ESAPI does not work there and names FooBar for the same purpose."
+The analysis of payments-api receives "Use parameterized queries for all SQL." and the repository statement, in their authors' words. That is all the document shows in **As received**, the view the preview opens on, though the count above it reports one overridden statement. Its **Annotated** view shows the project statement struck through and overridden by the repository statement, with the reason "The repository says ESAPI does not work there and names FooBar for the same purpose."
 
 A repository statement such as "No organization preferences apply to this repository." overrides every organization statement except headings and thematic breaks. The statement itself reaches the analysis as written.
 
@@ -111,7 +111,7 @@ So every statement in the effective document is a statement from one of the leve
 
 Repositories with the same inputs share one document. After an upgrade that changes the synthesis version, or a change of reasoning model, each repository with more than one non-empty level regenerates its document at its next analysis.
 
-**The analysis receives only the statements that apply.** Level labels, overridden statements, and reasons appear only in the **Annotated** view of the preview and of each result's **PREFERENCES** tab.
+**The analysis receives only the statements that apply.** It doesn't receive level labels, overridden statements, or reasons. Those appear in the **Annotated** view of the preview and of each result's **PREFERENCES** tab, in `pixee repo preferences preview`, and in the API.
 
 **Length limit.** The effective document can be at most 250,000 characters by default. Operators can change this with the Helm value `platform.preferences.maxEffectiveCharacters`. The limit applies only when more than one level is non-empty. If analyses often wait for other repositories' preferences to be generated, operators can raise `platform.preferences.generationConcurrency` (default 2).
 
@@ -122,7 +122,7 @@ Repositories with the same inputs share one document. After an upgrade that chan
 The document has two views, and the preview opens on **As received**:
 
 - **As received** shows the exact text the analysis receives: the statements that apply, with no level labels and no overridden statements.
-- **Annotated** labels each statement with its level. Each overridden statement stays in place, struck through and tagged **Overridden**, followed by every statement that overrode it and the model's one-sentence reason.
+- **Annotated** groups the statements by level and labels each with its level, except headings and thematic breaks, which carry no label. Each overridden statement stays in place, struck through and tagged **Overridden**, followed by every statement that overrode it and the model's one-sentence reason.
 
 **When generation fails,** the preview shows the cause, the error's detail, the levels involved with their sizes, and what to do (see [When preferences can't be generated](#when-preferences-cant-be-generated)). A failed **Regenerate** never replaces a document that is already ready for the same inputs: the preview says the latest regeneration failed, and analyses keep using the ready document until a regeneration succeeds.
 
@@ -140,7 +140,7 @@ Pixee checks a level only when it has at least two statements other than heading
 
 If the check fails or times out, the save still succeeds, and the editor says the check did not run. The check also doesn't run when no reasoning model is configured, and the organization version copied in at upgrade starts unchecked. An admin can select **Check again**.
 
-The repository preview shows the conflict check of every level it was built from, and marks each level whose check did not run.
+The repository preview shows the conflict check of every level it was built from, and marks each level whose check did not run. In both views, a warning icon marks each statement of a conflicting pair when both statements reach the document. A level's count of conflicting pairs links to those marks.
 
 ## When preferences can't be generated
 
