@@ -56,7 +56,7 @@ Only admins edit preferences when role enforcement is on: signed-in admins, serv
 
 A save made with the shared API key doesn't name a person. The edit history shows its author as `api-token`. If you need every edit to name its author, use a service account in the admin group instead of the shared API key.
 
-If another admin saved the level after you opened it, your save is refused and names who saved it and when. Select **Copy changes**: it copies your edit to the clipboard and reloads the level. Then make your change again.
+If another admin saved the level after you opened it, your save is refused and names who saved it and when. Select **Copy changes**: it copies your whole version of the level to the clipboard and reloads the level. Then make your change again in the reloaded text. Don't paste your whole copy over it, or you undo the other admin's save.
 
 ## Statements
 
@@ -140,7 +140,7 @@ Pixee checks a level only when it has at least two statements other than heading
 
 If the check fails or times out, the save still succeeds, and the editor says the check did not run. The check also doesn't run when no reasoning model is configured, and the organization version copied in at upgrade starts unchecked. An admin can select **Check again**.
 
-The repository preview shows the conflict check of every level it was built from, and marks each level whose check did not run. In both views, a warning icon marks each statement of a conflicting pair when both statements reach the document. A level's count of conflicting pairs links to those marks.
+The repository preview shows the conflict check of every level it was built from, and marks each level whose check did not run. In both of the preview's views, a warning icon marks each statement of a conflicting pair when both statements reach the document, and a level's count of conflicting pairs links to those marks. When none of a level's pairs has both statements in the document, for instance because a more specific level overrode one of them, its count says "none in this document" and has no link; read those pairs in that level's editor or **History**.
 
 ## When preferences can't be generated
 
