@@ -31,19 +31,19 @@
     "@algolia/autocomplete-shared" "1.19.2"
 
 "@algolia/autocomplete-core@^1.19.2":
-  version "1.19.13"
-  resolved "https://registry.yarnpkg.com/@algolia/autocomplete-core/-/autocomplete-core-1.19.13.tgz#196f3de03ae0d95f95508addc9810636daa12cf8"
-  integrity sha512-+ffTzm54Is9KuPEZd1R2FRwwpN6UBKjnBnhlCq0MV7ihjXVQ68q5WLR+LUSWC6Xa9wxr7OCo9FolzCMLD+Cv9w==
+  version "1.19.14"
+  resolved "https://registry.yarnpkg.com/@algolia/autocomplete-core/-/autocomplete-core-1.19.14.tgz#c6c2c3fab812d840a566db23384369d2b5c1dbf0"
+  integrity sha512-vRF28mjfQJRV+KqJ4P7Z6e8wlwxbkDe1eui5m1veR9xAT7Oh61x1Dm8UdaQogwqA51Xno3bMXG7LYX0vmmWhSw==
   dependencies:
-    "@algolia/autocomplete-plugin-algolia-insights" "1.19.13"
-    "@algolia/autocomplete-shared" "1.19.13"
+    "@algolia/autocomplete-plugin-algolia-insights" "1.19.14"
+    "@algolia/autocomplete-shared" "1.19.14"
 
-"@algolia/autocomplete-plugin-algolia-insights@1.19.13":
-  version "1.19.13"
-  resolved "https://registry.yarnpkg.com/@algolia/autocomplete-plugin-algolia-insights/-/autocomplete-plugin-algolia-insights-1.19.13.tgz#82eba6a5864c4ff96eae737c4793183cdfc411d0"
-  integrity sha512-4mWWJf73QfJyz5tE7OlfpvQYGjGPaM3UnEoJfoXCnjDkJIhIQDTVQ0GzXpA1MhURKD7m2RwvTI+c/OaK18QEYA==
+"@algolia/autocomplete-plugin-algolia-insights@1.19.14":
+  version "1.19.14"
+  resolved "https://registry.yarnpkg.com/@algolia/autocomplete-plugin-algolia-insights/-/autocomplete-plugin-algolia-insights-1.19.14.tgz#4ddd6629077903befd5fadc575048d3501c4a710"
+  integrity sha512-KRupJIkaCj1gIHr+XBMvW/7wYW8nU5aHWzA6pgs0He6klB665il5hG8qDXvIZVnLEdqltjwzpwQ9zbvL+AhTZg==
   dependencies:
-    "@algolia/autocomplete-shared" "1.19.13"
+    "@algolia/autocomplete-shared" "1.19.14"
 
 "@algolia/autocomplete-plugin-algolia-insights@1.19.2":
   version "1.19.2"
@@ -52,10 +52,10 @@
   dependencies:
     "@algolia/autocomplete-shared" "1.19.2"
 
-"@algolia/autocomplete-shared@1.19.13":
-  version "1.19.13"
-  resolved "https://registry.yarnpkg.com/@algolia/autocomplete-shared/-/autocomplete-shared-1.19.13.tgz#d65a25a2343ff5294751bedfe7794bdbc3757348"
-  integrity sha512-jF0MIh44PNP6r0GVplhM/tQCZuGIFTND+cTBuxXJ1fhdTIT1PGejSZiaw0Qse7+zE2aLWRixupC/xaHKmS2eqA==
+"@algolia/autocomplete-shared@1.19.14":
+  version "1.19.14"
+  resolved "https://registry.yarnpkg.com/@algolia/autocomplete-shared/-/autocomplete-shared-1.19.14.tgz#ead65353b79d777a913fc5680e7cb234b9d6af86"
+  integrity sha512-Cbc1LuSvl0Y9GZvNbyqzY7Rvfz3mT625ppHdlQVlNv01Y4A0GKvxGk0e1zAaVHHprO2haEybRF4kUEFK79lk4Q==
 
 "@algolia/autocomplete-shared@1.19.2":
   version "1.19.2"
@@ -3147,9 +3147,9 @@ ajv@^8.0.0, ajv@^8.20.0:
     require-from-string "^2.0.2"
 
 algoliasearch-helper@^3.26.0:
-  version "3.30.3"
-  resolved "https://registry.yarnpkg.com/algoliasearch-helper/-/algoliasearch-helper-3.30.3.tgz#97f15c3dac4c19d88b5f93e7a20ad6ec048dfe87"
-  integrity sha512-gMl/BG+1200HGAB40jr0pa29hoc1RgQ3LnPrj2RkxmXDF1XdsYS+xO6pOZwqY0y75FMWSxornuqIq3A106uhug==
+  version "3.30.4"
+  resolved "https://registry.yarnpkg.com/algoliasearch-helper/-/algoliasearch-helper-3.30.4.tgz#4f6fddebb7d69ea74a23983ab210b5b7423be143"
+  integrity sha512-4Wy6pJGA2RqF0url7NctrqQeGtDfBHiDUeuhlvipibd3FUzuBd5k7p7+ohR68JI7z9StSBU1eHLTJaPIrncRDw==
   dependencies:
     "@algolia/events" "^4.0.1"
 
@@ -3330,9 +3330,9 @@ balanced-match@^4.0.2:
   integrity sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==
 
 baseline-browser-mapping@^2.11.37:
-  version "2.11.42"
-  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.42.tgz#ddd58ec14b92216df248938d64c944594841ae47"
-  integrity sha512-zZavzWoNo65+3gcv5AQetEgQ86Rbsge3QPe3wjQFjl1D4/mYzqreOR6DkE0SMMBqYr95w0mLi+69+V0SSeOStQ==
+  version "2.11.43"
+  resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.43.tgz#3bcda72f2e83152f0b59707043055ef0406f5331"
+  integrity sha512-eIcauK+vxL4+QPckplIkzxBlJtVec3UlcoOQJIDr43rq+SmUTdfw/qzGx7MqjBYoE5VbwyZU4QYP7qlm9wI+9w==
 
 batch@0.6.1:
   version "0.6.1"
