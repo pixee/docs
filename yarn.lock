@@ -2668,9 +2668,9 @@
   integrity sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==
 
 "@types/express-serve-static-core@*", "@types/express-serve-static-core@^5.0.0":
-  version "5.1.3"
-  resolved "https://registry.yarnpkg.com/@types/express-serve-static-core/-/express-serve-static-core-5.1.3.tgz#9d34c88c0c9ee62b9a6e4d9f8ab8d7e29688e6b4"
-  integrity sha512-dPfW8NFiOF4wOHc7+N/QSxlY9cfSsenewGbAz8C8U/MULPd/YZ27LvJUIlzaXie7e6Ove9YunJGgC9tbHD2cKw==
+  version "5.1.4"
+  resolved "https://registry.yarnpkg.com/@types/express-serve-static-core/-/express-serve-static-core-5.1.4.tgz#390b02bf11470b9e7318c7911a0259ea08d0d88e"
+  integrity sha512-T/lMumr9/Yx2lI/3BC+YlMB3MZe8wo61wqsANks61vsrvscX+knG8CFp1XLWEHOqGVyPEBCsMqu81u/sO2iJZA==
   dependencies:
     "@types/node" "*"
     "@types/qs" "*"
@@ -2787,9 +2787,9 @@
   integrity sha512-GsCCIZDE/p3i96vtEqx+7dBUGXrc7zeSK3wwPHIaRThS+9OhWIXRqzs4d6k1SVU8g91DrNRWxWUGhp5KXQb2VA==
 
 "@types/node@*":
-  version "26.6.11"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.11.tgz#17799a1ddc1edfc99222a906a0952b3c9be8794a"
-  integrity sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==
+  version "26.6.12"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.12.tgz#955dca42dec0bea2a6898e0fdc52f40171ccabac"
+  integrity sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==
   dependencies:
     undici-types "~8.9.0"
 
@@ -4859,9 +4859,9 @@ gopd@^1.0.1, gopd@^1.2.0:
   integrity sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==
 
 got@^12.1.0, got@^16.3.0:
-  version "16.3.0"
-  resolved "https://registry.yarnpkg.com/got/-/got-16.3.0.tgz#491157891a921674a7d7ae119f5a67101700168c"
-  integrity sha512-Of/SbWYLYfyplJhvPONjmtmBSbI0Xf8cqiQZvb+UQh3S1IFj9T+8UBAKWPIy52Q8lM9xNqB2HrPy97Q9/BFHsw==
+  version "16.3.1"
+  resolved "https://registry.yarnpkg.com/got/-/got-16.3.1.tgz#3e3a8173415167641343472f922082fb05dcab40"
+  integrity sha512-H3SyD3m+Fi6JFZumyYcoFsHBwQe0XJCjehROEK58rG9RYsKDjdAafvCuLJUCN8UkmeRSlGbm+ggO5s6pcMs75Q==
   dependencies:
     "@sindresorhus/is" "^8.1.0"
     byte-counter "^0.1.0"
