@@ -51,6 +51,7 @@
     "minimatch": "^11.0.12",
     "qs": "^6.17.2",
     "serialize-javascript": "^7.1.5",
+    "tinypool": "^2.2.0",
     "uuid": "^14.0.3",
     "yaml": "^2.9.1"
   }
