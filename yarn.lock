@@ -4858,7 +4858,7 @@ gopd@^1.0.1, gopd@^1.2.0:
   resolved "https://registry.yarnpkg.com/gopd/-/gopd-1.2.0.tgz#89f56b8217bdbc8802bd299df6d7f1081d7e51a1"
   integrity sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==
 
-got@^12.1.0, got@^16.3.1:
+got@^12.1.0, got@^16.3.2:
   version "16.3.2"
   resolved "https://registry.yarnpkg.com/got/-/got-16.3.2.tgz#5b4feccdfe127d59a84b5100b40eed1d5e797dfb"
   integrity sha512-EdhBdIVjgAKgNuzwlztWXtyPyqaRfN8SUioBJiODIZfBLzJRhFXEvP35Jl9Zk6R3iUxq9N+Y6mWEpRW0Jpd8RA==
