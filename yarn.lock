@@ -8003,9 +8003,9 @@ reusify@^1.0.4:
   integrity sha512-g6QUff04oZpHs0eG5p83rFLhHeV00ug/Yf9nZM6fLeUrPguBTkTQOdpAWWspMh55TZfVQDPaN3NQJfbVRAxdIw==
 
 rtlcss@^4.1.0:
-  version "4.4.0"
-  resolved "https://registry.yarnpkg.com/rtlcss/-/rtlcss-4.4.0.tgz#d43add4938eb7ed5dbe4aab476d064c086baa90e"
-  integrity sha512-e0maE9cqS/iSg9WCKj7R66KmpRLUo2AK/1pbHs5y2Omlk/YBPQ31RhxpATQVoPgORr1Ke36zALoJwBF7uxZdzg==
+  version "4.5.0"
+  resolved "https://registry.yarnpkg.com/rtlcss/-/rtlcss-4.5.0.tgz#51d04dedc3e0513b5873eab631dc86c1d7986ed1"
+  integrity sha512-E/iRfpexrkcL1jntextpg8+/6fDly7UeibVGwj6rELEvaCIvsRbxIo6jCiNaZ/IaCV1bfw7f2jwOno65v9K1aQ==
   dependencies:
     escalade "^3.1.1"
     picocolors "^1.0.0"
