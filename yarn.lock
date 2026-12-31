@@ -2279,7 +2279,7 @@
     unist-util-visit "^5.0.0"
     vfile "^6.0.0"
 
-"@mdx-js/react@^3.0.0", "@mdx-js/react@^3.1.1":
+"@mdx-js/react@^3.0.0", "@mdx-js/react@^3.2.0":
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/@mdx-js/react/-/react-3.2.0.tgz#96d9c64292225a37df672042902470b1c96d8515"
   integrity sha512-7mP3h6GRUI4l8sReo3j/f/tqtaBxasXo8XdkbJwC5hgCLaNUMEaYfq6B8TA/4w4ZLSpWIsyBL95wXqMmnNerQw==
